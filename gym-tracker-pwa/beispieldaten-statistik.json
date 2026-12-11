@@ -1,0 +1,16 @@
+{
+  "machines": [
+    { "id": 1, "name": "Brustpresse" },
+    { "id": 2, "name": "Latzug" },
+    { "id": 3, "name": "Beinpresse" }
+  ],
+  "history": [
+    { "machine": "Brustpresse", "date": "02.12.2026", "dateISO": "2026-12-02", "sets": [{ "weight": 30, "reps": 12 }, { "weight": 35, "reps": 10 }, { "weight": 35, "reps": 9 }] },
+    { "machine": "Latzug", "date": "03.12.2026", "dateISO": "2026-12-03", "sets": [{ "weight": 40, "reps": 12 }, { "weight": 45, "reps": 10 }] },
+    { "machine": "Brustpresse", "date": "05.12.2026", "dateISO": "2026-12-05", "sets": [{ "weight": 35, "reps": 12 }, { "weight": 40, "reps": 8 }] },
+    { "machine": "Beinpresse", "date": "06.12.2026", "dateISO": "2026-12-06", "sets": [{ "weight": 100, "reps": 12 }, { "weight": 110, "reps": 10 }] },
+    { "machine": "Brustpresse", "date": "08.12.2026", "dateISO": "2026-12-08", "sets": [{ "weight": 40, "reps": 10 }, { "weight": 40, "reps": 9 }] },
+    { "machine": "Latzug", "date": "09.12.2026", "dateISO": "2026-12-09", "sets": [{ "weight": 45, "reps": 12 }, { "weight": 50, "reps": 8 }] },
+    { "machine": "Brustpresse", "date": "11.12.2026", "dateISO": "2026-12-11", "sets": [{ "weight": 42.5, "reps": 10 }, { "weight": 42.5, "reps": 8 }, { "weight": 40, "reps": 12 }] }
+  ]
+}
